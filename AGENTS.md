@@ -7,7 +7,7 @@ the context needed to work reliably in this repository.
 
 SACCO discovery. Data: SASRA registry.
 
-**Live app:** https://saccoscout.streamlit.app  
+**Live app:** https://chaguasacco.streamlit.app  
 **Portfolio:** https://gabrielmahia.github.io
 
 ## Structure
